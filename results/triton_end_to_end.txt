@@ -1,0 +1,2 @@
+use_triton=False: decode p50 23.86 ms/step
+use_triton=True: decode p50 24.13 ms/step

@@ -1,0 +1,4 @@
+# Colab already ships torch + triton; this adds only what the GPU benchmarks need.
+transformers>=4.45,<4.48
+pytest
+datasets>=2.20,<3.2

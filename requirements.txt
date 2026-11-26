@@ -1,0 +1,8 @@
+torch>=2.4
+numpy<2.2
+transformers>=4.45,<4.48
+safetensors
+onnx>=1.16,<1.18
+onnxruntime>=1.19,<1.21
+datasets>=2.20,<3.2
+pytest

@@ -1,0 +1,3 @@
+CUDA kernel launches during decode (Qwen2.5-0.5B, batch 1, 32 tokens, Tesla T4, torch.profiler):
+eager-dynamic : 37985 launches (1187 per token)
+compile-static: 15596 launches (487 per token)
